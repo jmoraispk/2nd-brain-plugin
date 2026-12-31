@@ -4,6 +4,12 @@ Capture notes into a chosen day's log and review ranges in a week/month activity
 
 This is the PWA-equivalent surface for the [2nd-brain](https://github.com/jmoraispk/2nd-brain) framework — same daily loop, running inside Obsidian on your phone.
 
+<p align="center">
+  <img src="docs/mobile-dashboard.png" width="340" alt="Second Brain in dark mode showing daily capture counts for June and a note drafted for June 26">
+  <br>
+  <em>Month view on an emulated phone with sample data.</em>
+</p>
+
 ## Vault structure
 
 The plugin organizes the vault into two authoring zones plus the PARA tier. The AI side mirrors the human side — same hierarchy, same anchors — so the two streams stay legible side-by-side.
@@ -171,6 +177,7 @@ frontmatter field.
 
 ## Release log
 
+- v0.20.5 — **Mobile preview.** Added a phone screenshot of the activity calendar and Capture panel to the README.
 - v0.20.4 — **Compact Capture + date-icon clearance.** Capture's text area starts at three rows with a 96px minimum instead of five rows with a 126px minimum. Review date text has left-side clearance for Obsidian's left-positioned calendar icon, including on Android. Review fields stay side by side, Review sizing stays compact, and the top calendar is unchanged.
 - v0.20.3 — **Revert phone layout changes.** Restores the v0.20.1 calendar arrangement, Review date layout, and original Capture/Review sizing by reverting v0.20.2. No further layout changes are included.
 - v0.20.2 — **Phone calendar and panel spacing (reverted in v0.20.3).** Moved phone calendar arrows beside the title with toggles below, stacked Review date inputs, and added a shared minimum panel height.
